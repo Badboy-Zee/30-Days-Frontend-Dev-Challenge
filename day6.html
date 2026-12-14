@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Day 6</title>
+    </head>
+    <body>
+        <fieldset>
+            <legend> STUDENT DETAILS </legend>
+        <form action="#" method="post">
+           <label for="name"> Full Name:</label>
+           <input type="text" id="name" name="name" required placeholder="John Omeego">
+           <br>
+           <label for="email"> Email:</label>
+           <input type="email" id="email" name="email" required placeholder="john.omeego@example.com">
+           <br>
+       </fieldset>
+           <label for="password"> Password:</label>
+           <input type="password" id="password" name="password" required placeholder="********">
+           <br>
+           <label for="dateOfBirth"> Date of Birth:</label>
+           <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+           <br>
+           <label for="gender"> Gender:</label>
+              <input type="radio" id="male" name="gender" value="male">
+              <label for="male"> Male</label>
+              <input type="radio" id="female" name="gender" value="female">
+              <label for="female"> Female</label>
+           <br>
+           <label for="Course"> Course:</label>
+           <select id="Course" name="Course" required>
+               <option value="">Select Course</option>
+               <option value="HTML"> HTML </option>
+               <option value="CSS"> CSS </option>
+               <option value="JavaScript"> JavaScript </option>
+           </select>
+           <br>
+           <label for="Interests"> Interests:</label>
+           <input type="checkbox" id="webDevelopment" name="Interests" value="Web Development">
+           <label for="webDevelopment"> Web Development</label>
+           <input type="checkbox" id="dataScience" name="Interests" value="Data Science">
+           <label for="dataScience"> Data Science</label>
+           <input type="checkbox" id="machineLearning" name="Interests" value="Machine Learning">
+           <label for="machineLearning"> Machine Learning </label>
+           <input type="checkbox" id="artificialIntelligence" name="Interests" value="Artificial Intelligence">
+           <label for="artificialIntelligence"> Artificial Intelligence </label>
+           <br>
+           <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Write a short bio about yourself..."></textarea>
+           <br>
+           <input type="checkbox" id="terms" name="Terms" value="agree">
+           <label for="terms"> I agree to the terms and conditions</label>
+           <br>
+           <button type="submit"> Register </button>
+           <button type="reset"> Reset </button>
+           <br>
+        </form>
+    </body>
+</html>
